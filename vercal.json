@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/go",
+      "destination": "https://docs.google.com/forms/d/e/1FAIpQLSd2WZxtGBHJE8nGLAFelhsYJ-R92SEh7GQleXTZhREqI-F3DQ/viewform?usp=header",
+      "permanent": false
+    }
+  ]
+}
